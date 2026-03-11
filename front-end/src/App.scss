@@ -1,0 +1,37 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  padding: 20px;
+
+  .converter-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+
+    .ant-upload-drag {
+      background-color: #fafafa;
+      border: 2px dashed #d9d9d9;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+
+      &:hover {
+        border-color: #1890ff;
+      }
+    }
+
+    .convert-btn {
+      margin-top: 24px;
+      width: 100%;
+      height: 48px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+  }
+}
